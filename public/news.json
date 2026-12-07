@@ -1,171 +1,161 @@
 {
-  "generatedAt": "2026-11-30T22:37:12.449Z",
+  "generatedAt": "2026-12-07T22:53:29.979Z",
   "source": "universetoday.com",
   "items": [
     {
-      "id": "192c94e061fc",
-      "title": "Searching for Trapped Dark Matter in the Sun, Earth, Jupiter and White Dwarfs",
-      "link": "https://www.universetoday.com/articles/searching-for-trapped-dark-matter-in-the-sun-earth-jupiter-and-white-dwarfs",
-      "date": "2026-11-30T20:45:30.000Z",
-      "summary": "Physicists are searching everywhere for dark matter. If dark matter is weakly interacting massive particles (WIMPS), then it's theoretically possible they can become trapped in the Sun, Earth,…",
+      "id": "e279b12aaf6f",
+      "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
+      "link": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
+      "date": "2026-12-07T22:19:27.000Z",
+      "summary": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina…",
+      "themes": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "f59273d07406",
+      "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
+      "link": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
+      "date": "2026-12-07T20:13:28.000Z",
+      "summary": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in…",
       "themes": [
         "solar-system",
         "exoplanets"
       ]
     },
     {
-      "id": "7752e6db247d",
-      "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
-      "link": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
-      "date": "2026-11-30T02:17:39.000Z",
-      "summary": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and…",
-      "themes": [
-        "solar-system",
-        "telescopes"
-      ]
-    },
-    {
-      "id": "9db442e45cb0",
-      "title": "Can Orbital AI Data Centers Ever Beat Earth on Price?",
-      "link": "https://www.universetoday.com/articles/can-orbital-ai-data-centers-ever-beat-earth-on-price",
-      "date": "2026-11-29T12:05:24.000Z",
-      "summary": "Over the past few days we’ve been covering a series of papers by Dr. Slava Turyshev, a physicist at NASA’s Jet Propulsion Laboratory, about the realities of orbital data centers. After looking at the…",
+      "id": "ab70ccaa9640",
+      "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
+      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
+      "date": "2026-12-06T23:52:44.000Z",
+      "summary": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare…",
       "themes": [
         "missions"
       ]
     },
     {
-      "id": "71c975191447",
-      "title": "New Model Suggests Earth-Class Planet Lurks Beyond Pluto",
-      "link": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
-      "date": "2026-11-29T03:14:56.000Z",
-      "summary": "The longstanding hypothesis that “Planet Nine” exists in the far reaches of the solar system beyond the orbit of Neptune has torn apart the scientific community. This is based on formation and…",
+      "id": "6546367451f8",
+      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+      "link": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+      "date": "2026-12-05T16:33:29.000Z",
+      "summary": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet…",
+      "themes": [
+        "solar-system",
+        "exoplanets"
+      ]
+    },
+    {
+      "id": "1b8262de767e",
+      "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
+      "link": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
+      "date": "2026-12-04T16:20:58.000Z",
+      "summary": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its…",
+      "themes": [
+        "telescopes",
+        "missions"
+      ]
+    },
+    {
+      "id": "8ec08f40052e",
+      "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
+      "link": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+      "date": "2026-12-03T20:57:35.000Z",
+      "summary": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
+      "themes": [
+        "solar-system",
+        "missions"
+      ]
+    },
+    {
+      "id": "eddbd192e67b",
+      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
+      "link": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
+      "date": "2026-12-03T18:18:22.000Z",
+      "summary": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be…",
       "themes": [
         "solar-system"
       ]
     },
     {
-      "id": "3582425fcc8f",
-      "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
-      "link": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
-      "date": "2026-11-29T02:22:18.000Z",
-      "summary": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
+      "id": "7b1bccb767e7",
+      "title": "Colliding Sunspots Generate Powerful Flares",
+      "link": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
+      "date": "2026-12-03T18:04:41.000Z",
+      "summary": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations…",
+      "themes": [
+        "solar-system",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "19b90d287a57",
+      "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
+      "link": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
+      "date": "2026-12-03T13:52:45.000Z",
+      "summary": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've…",
+      "themes": [
+        "exoplanets"
+      ]
+    },
+    {
+      "id": "1e67d4e7d26d",
+      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
+      "link": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
+      "date": "2026-12-02T18:05:41.000Z",
+      "summary": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of…",
       "themes": [
         "solar-system"
       ]
     },
     {
-      "id": "321de432c6e4",
-      "title": "NASA’s Giant Pressure Cooker Reveals How Venus Hides Clues to Its Potential Watery Past",
-      "link": "https://www.universetoday.com/articles/nasas-giant-pressure-cooker-reveals-how-venus-hides-clues-to-its-potential-watery-past",
-      "date": "2026-11-28T11:30:34.000Z",
-      "summary": "Venus will be drawing a lot of attention in the near future. So far, no spacecraft has survived on its surface for more than a few hours, and that was back in the 1970s and ‘80s. But a series of new…",
+      "id": "a28cf768b0d8",
+      "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
+      "link": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
+      "date": "2026-12-02T17:56:17.000Z",
+      "summary": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and…",
       "themes": [
         "solar-system",
         "missions"
       ]
     },
     {
-      "id": "fd9005091ca3",
-      "title": "BepiColombo Captures Mercury Orbit After 8-Year Trip",
-      "link": "https://www.universetoday.com/articles/bepicolombo-captures-mercury-orbit-after-8-year-trip",
-      "date": "2026-11-28T04:40:16.000Z",
-      "summary": "The planet Mercury might be one of the least explored planetary bodies in the solar system, but its is arguably the most crucial in helping scientists better understand the formation and evolution of…",
+      "id": "9c5c05e74139",
+      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
+      "link": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
+      "date": "2026-12-02T17:55:33.000Z",
+      "summary": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore…",
       "themes": [
         "solar-system",
-        "missions"
-      ]
-    },
-    {
-      "id": "64d473c76517",
-      "title": "Nuclear Pathfinder Mission To Ceres Would Usher In Era Of Interplanetary Transport",
-      "link": "https://www.universetoday.com/articles/nuclear-pathfinder-mission-to-ceres-would-usher-in-era-of-interplanetary-transport",
-      "date": "2026-11-28T04:12:20.000Z",
-      "summary": "The dwarf planet Ceres, the first object discovered in the Main Asteroid Belt, could play a revolutionary role in opening the outer solar system to a faster, cheaper means of interplanetary…",
-      "themes": [
-        "solar-system",
-        "missions"
-      ]
-    },
-    {
-      "id": "de0e2e20c06c",
-      "title": "All the Gaps We See in Protoplanetary Disks Aren't From Planets",
-      "link": "https://www.universetoday.com/articles/all-the-gaps-we-see-in-protoplanetary-disks-arent-from-planets",
-      "date": "2026-11-27T22:54:51.000Z",
-      "summary": "Astronomers have observed dozens of protoplanetary disks around young stars. ALMA has proven to be especially effective at this task. It's found rings and gaps, and they signify young planets forming…",
-      "themes": [
-        "telescopes"
-      ]
-    },
-    {
-      "id": "93618e10a408",
-      "title": "The ESO is Deeply Concerned About Space Data Centers, and the Rest of Us Should Be Too",
-      "link": "https://www.universetoday.com/articles/the-eso-is-deeply-concerned-about-space-data-centers-and-the-rest-of-us-should-be-too",
-      "date": "2026-11-27T22:51:28.000Z",
-      "summary": "The European Southern Observatory has expressed its dismay at the approval of SpaceX's satellite AI system. The system, called Starmind, calls for another 1 million satellites in Low Earth Orbit. All…",
-      "themes": [
-        "telescopes"
-      ]
-    },
-    {
-      "id": "005691c52f2b",
-      "title": "Should Space Data Centers Run on Solar Panels, Nuclear Reactors, or Both?",
-      "link": "https://www.universetoday.com/articles/should-space-data-centers-run-on-solar-panels-nuclear-reactors-or-both",
-      "date": "2026-11-27T12:41:18.000Z",
-      "summary": "The last few days we’ve been covering a series of papers by Dr. Slava Turyshev of NASA’s Jet Propulsion Laboratory about the constraints surrounding the use of orbital data centers in space. One that…",
-      "themes": [
-        "solar-system",
-        "missions"
-      ]
-    },
-    {
-      "id": "c17a567f5d37",
-      "title": "Astronomers Discover a Hidden Binary in a Star System Used to Calibrate the JWST",
-      "link": "https://www.universetoday.com/articles/astronomers-discover-a-hidden-binary-in-a-star-system-used-to-calibrate-the-jwst",
-      "date": "2026-11-26T23:08:59.000Z",
-      "summary": "Researchers from the Xinjiang Astronomical Observatory of the Chinese Academy of Sciences have discovered a binary system in a field used to calibrate the JWST's optics.",
-      "themes": [
         "telescopes",
         "exoplanets"
       ]
     },
     {
-      "id": "b4cb231df996",
-      "title": "Slingshot Earth: NASA's Europa Clipper Will Gain Speed and Tests Its Instruments During Its Earth Flyby",
-      "link": "https://www.universetoday.com/articles/slingshot-earth-nasas-europa-clipper-will-gain-speed-and-tests-its-instruments-during-its-earth-flyb",
-      "date": "2026-11-26T21:04:40.000Z",
-      "summary": "NASA's Europa Clipper launched in October 2024, on its way to the Jupiter system. But it hasn't left the inner Solar System yet. It used a gravity braking maneuver at Mars in March 2025 to direct it…",
+      "id": "2ced889ce600",
+      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
+      "link": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
+      "date": "2026-12-01T18:07:40.000Z",
+      "summary": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's…",
       "themes": [
-        "solar-system",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "7f92ae9410de",
+      "title": "The Rise of Astrosociology: How Can Archaeology and Inform Analog Astronaut Missions?",
+      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions",
+      "date": "2026-12-01T17:39:28.000Z",
+      "summary": "The Astrosociology Research Institute was founded in 2008 as part of a growing movement dedicated to examining humanity's future in space through the lens of the social sciences and related…",
+      "themes": [
         "missions"
       ]
     },
     {
-      "id": "f79dcf57cbaf",
-      "title": "Detection of Vaporized Rock Reveals the Birth of a Solar System",
-      "link": "https://www.universetoday.com/articles/detection-of-vaporized-rock-reveals-the-birth-of-a-solar-system",
-      "date": "2026-11-26T16:40:33.000Z",
-      "summary": "Astronomers have detected titanium oxide in gas form for the first time around a young, massive star. The detection offers a rare glimpse into the very earliest stages of solar system formation,…",
-      "themes": [
-        "solar-system"
-      ]
-    },
-    {
-      "id": "eaac8eb2e9e8",
-      "title": "Robots, Not Astronauts, Will Have to Fix Space Data Centers",
-      "link": "https://www.universetoday.com/articles/robots-not-astronauts-will-have-to-fix-space-data-centers",
-      "date": "2026-11-26T16:28:00.000Z",
-      "summary": "Yesterday we explored some of the difficulties facing orbital data centers in our look at the bottleneck of launching enough solar panels and radiative cooling systems to power the AI computing boom…",
-      "themes": [
-        "solar-system"
-      ]
-    },
-    {
-      "id": "fc16ca5375fe",
-      "title": "Chang'e-6 Samples Reveal the Violent Chain Reaction That Built the Moon’s Largest Crater",
-      "link": "https://www.universetoday.com/articles/change-6-samples-reveal-the-violent-chain-reaction-that-built-the-moons-largest-crater",
-      "date": "2026-11-26T13:31:00.000Z",
-      "summary": "One of the most prominent features on the Moon is one we can’t regularly see, at least not completely. The South Pole-Aitken (SPA) basin is one of the largest, oldest, and deepest impact craters on…",
+      "id": "a9836e9d1ba8",
+      "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
+      "link": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
+      "date": "2026-12-01T12:15:00.000Z",
+      "summary": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our…",
       "themes": [
         "solar-system",
         "missions"
