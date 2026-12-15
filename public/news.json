@@ -1,164 +1,176 @@
 {
-  "generatedAt": "2026-12-07T22:53:29.979Z",
+  "generatedAt": "2026-12-15T06:39:57.450Z",
   "source": "universetoday.com",
   "items": [
     {
-      "id": "e279b12aaf6f",
-      "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
-      "link": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
-      "date": "2026-12-07T22:19:27.000Z",
-      "summary": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina…",
+      "id": "e5fac5d9a560",
+      "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+      "link": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+      "date": "2026-12-14T21:28:05.000Z",
+      "summary": "Ever since they were discovered more than a decade ago, scientists have been dreaming of new ways of detecting gravitational waves. A new paper in Physical Review D from researchers at UC Berkeley…",
       "themes": [
         "telescopes"
       ]
     },
     {
-      "id": "f59273d07406",
-      "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
-      "link": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
-      "date": "2026-12-07T20:13:28.000Z",
-      "summary": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in…",
+      "id": "c0a48aed6cf1",
+      "title": "The JWST Spots Exomoons and Other Oddities in Orion",
+      "link": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
+      "date": "2026-12-14T20:08:44.000Z",
+      "summary": "Astronomers working with the JWST have examined the Orion Nebula Cluster and made some surprising discoveries. There are three new exoplanets candidates, so young that they may still have their…",
       "themes": [
-        "solar-system",
+        "telescopes",
         "exoplanets"
       ]
     },
     {
-      "id": "ab70ccaa9640",
-      "title": "The Rise of Astrosociology: The Societal Benefits of Analog Missions",
-      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-societal-benefits-of-analog-missions",
-      "date": "2026-12-06T23:52:44.000Z",
-      "summary": "In its latest newsletter, the Astrosociology Research Institute (ARI) shares stories that show how analog astronaut missions could have broader societal benefits. The missions not only prepare…",
+      "id": "96fb61643435",
+      "title": "A New Framework to Probe Short-Lived Phase of Binary Stars",
+      "link": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+      "date": "2026-12-13T19:44:00.000Z",
+      "summary": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The…",
       "themes": [
-        "missions"
-      ]
-    },
-    {
-      "id": "6546367451f8",
-      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-      "link": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
-      "date": "2026-12-05T16:33:29.000Z",
-      "summary": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet…",
-      "themes": [
-        "solar-system",
         "exoplanets"
       ]
     },
     {
-      "id": "1b8262de767e",
-      "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
-      "link": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
-      "date": "2026-12-04T16:20:58.000Z",
-      "summary": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its…",
+      "id": "949789f541de",
+      "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
+      "link": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+      "date": "2026-12-13T13:23:41.000Z",
+      "summary": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket”…",
       "themes": [
         "telescopes",
         "missions"
       ]
     },
     {
-      "id": "8ec08f40052e",
-      "title": "After More Than 8 Years and Nine Flybys, Bepi-Colombo is Orbiting Mercury",
-      "link": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
-      "date": "2026-12-03T20:57:35.000Z",
-      "summary": "Bepi-Colombo is finally in orbit around Mercury. The combined ESA/JAXA mission features a unique two-orbiter design. Among the many question it hopes to answer is the mystery of Mercury's shrinkage.",
+      "id": "4b197bc6803b",
+      "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
+      "link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "date": "2026-12-13T02:46:37.000Z",
+      "summary": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image…",
+      "themes": [
+        "telescopes",
+        "exoplanets",
+        "missions"
+      ]
+    },
+    {
+      "id": "d84de6f59e1a",
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "link": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+      "date": "2026-12-12T22:33:34.000Z",
+      "summary": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut…",
+      "themes": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "2dd4d198ed70",
+      "title": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next?",
+      "link": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "date": "2026-12-12T02:05:59.000Z",
+      "summary": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa — but there's much, much more to come.",
       "themes": [
         "solar-system",
         "missions"
       ]
     },
     {
-      "id": "eddbd192e67b",
-      "title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
-      "link": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
-      "date": "2026-12-03T18:18:22.000Z",
-      "summary": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be…",
+      "id": "9e5444333663",
+      "title": "The Roman's Detailed View of a Changing Galaxy",
+      "link": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+      "date": "2026-12-11T17:09:18.000Z",
+      "summary": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other…",
+      "themes": [
+        "telescopes"
+      ]
+    },
+    {
+      "id": "acad16d4a3b0",
+      "title": "Hello Earth, Goodbye Earth. The Europa Clipper's Parting Shots of Our Planet",
+      "link": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
+      "date": "2026-12-11T14:29:30.000Z",
+      "summary": "The Europa Clipper has completed its gravity-assist maneuvers and is now on its way to the Jovian system to study the icy ocean moon Europa. It captured images of Earth during its last flyby a few…",
+      "themes": [
+        "solar-system",
+        "missions"
+      ]
+    },
+    {
+      "id": "db8d56eb97e5",
+      "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
+      "link": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
+      "date": "2026-12-11T12:20:00.000Z",
+      "summary": "Get ready to catch one of the year’s annual meteor showers at its best. Over the past few years, the December Geminids have overtaken the August Perseids as the top annual meteor shower to watch.…",
       "themes": [
         "solar-system"
       ]
     },
     {
-      "id": "7b1bccb767e7",
-      "title": "Colliding Sunspots Generate Powerful Flares",
-      "link": "https://www.universetoday.com/articles/colliding-sunspots-generate-powerful-flares",
-      "date": "2026-12-03T18:04:41.000Z",
-      "summary": "The Sun's magnetic fields drive its sunspots, flares, and coronal mass ejections. But how it all fits together has been difficult to understand in detail. New simulations based on real observations…",
+      "id": "df2b68ca2367",
+      "title": "NASA Awards Contract for the Moon Base's Transportation System",
+      "link": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
+      "date": "2026-12-11T01:39:54.000Z",
+      "summary": "NASA has selected a.i. solutions Inc. to provide the engineering and mission support for the Moon Base Transportation system, a crucial element for building and sustaining the proposed Moon Base.",
+      "themes": [
+        "solar-system",
+        "missions"
+      ]
+    },
+    {
+      "id": "4977f4b1ff91",
+      "title": "The Asteroids That Brought Water to Earth Created Their Own Carbon, Says Yale Study",
+      "link": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
+      "date": "2026-12-10T22:28:16.000Z",
+      "summary": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon (elements crucial to the emergence of life) changed over time inside the asteroids that…",
+      "themes": [
+        "solar-system"
+      ]
+    },
+    {
+      "id": "7584fbb9ce29",
+      "title": "Mars Has A Lot To Teach Us About Exoplanet Habitability",
+      "link": "https://www.universetoday.com/articles/mars-has-a-lot-to-teach-us-about-exoplanet-habitability",
+      "date": "2026-12-10T19:25:03.000Z",
+      "summary": "When it comes finding habitable exoplanets, we're far more likely to come across marginally habitable worlds than we are worlds like Earth. Our planet has sustained habitable conditions for billions…",
+      "themes": [
+        "solar-system",
+        "exoplanets"
+      ]
+    },
+    {
+      "id": "1773269e06d3",
+      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+      "link": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
+      "date": "2026-12-10T18:26:00.000Z",
+      "summary": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C.…",
       "themes": [
         "solar-system",
         "telescopes"
       ]
     },
     {
-      "id": "19b90d287a57",
-      "title": "A Dim, Long-Lasting Supernova That Defies Expectations",
-      "link": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
-      "date": "2026-12-03T13:52:45.000Z",
-      "summary": "When white dwarfs explode, they're called Type Ia supernovae. Astronomers use them as standard candles in the cosmic distance ladder because they know they're all the same brightness. But they've…",
-      "themes": [
-        "exoplanets"
-      ]
-    },
-    {
-      "id": "1e67d4e7d26d",
-      "title": "How an Ancient Asteroid Cooked Interstellar Chemicals Before Crashing Onto a UK Driveway",
-      "link": "https://www.universetoday.com/articles/how-an-ancient-asteroid-cooked-interstellar-chemicals-before-crashing-onto-a-uk-driveway",
-      "date": "2026-12-02T18:05:41.000Z",
-      "summary": "On February 28th, 2021, a massive fireball streaked across the skies of Gloucestershire in the UK. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and thousands of…",
-      "themes": [
-        "solar-system"
-      ]
-    },
-    {
-      "id": "a28cf768b0d8",
-      "title": "NASA's DART Mission Created a Huge Crater on the Asteroid Dimorphos",
-      "link": "https://www.universetoday.com/articles/nasas-dart-mission-created-a-huge-crater-on-the-asteroid-dimorphos",
-      "date": "2026-12-02T17:56:17.000Z",
-      "summary": "After NASA launched its DART mission to slam into the asteroid Dimorphos, the ESA launched its complementary Hera mission. Hera has now reached Dimorphos and its larger binary partner Didymos, and…",
-      "themes": [
-        "solar-system",
-        "missions"
-      ]
-    },
-    {
-      "id": "9c5c05e74139",
-      "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-      "link": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-      "date": "2026-12-02T17:55:33.000Z",
-      "summary": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore…",
+      "id": "c78f6fa23b05",
+      "title": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
+      "link": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
+      "date": "2026-12-10T16:45:42.000Z",
+      "summary": "A radio telescope on the far side of the Moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to…",
       "themes": [
         "solar-system",
         "telescopes",
-        "exoplanets"
-      ]
-    },
-    {
-      "id": "2ced889ce600",
-      "title": "A 30-Year Movie of Tycho's Supernova's Expanding Blast Wave",
-      "link": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
-      "date": "2026-12-01T18:07:40.000Z",
-      "summary": "Tycho Brahe was an astronomer from before the invention of the telescope, known for his strong observational skills. He observed a supernova explosion in 1572 and now it's named after him. Tycho's…",
-      "themes": [
-        "telescopes"
-      ]
-    },
-    {
-      "id": "7f92ae9410de",
-      "title": "The Rise of Astrosociology: How Can Archaeology and Inform Analog Astronaut Missions?",
-      "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-how-can-archaeology-and-inform-analog-astronaut-missions",
-      "date": "2026-12-01T17:39:28.000Z",
-      "summary": "The Astrosociology Research Institute was founded in 2008 as part of a growing movement dedicated to examining humanity's future in space through the lens of the social sciences and related…",
-      "themes": [
         "missions"
       ]
     },
     {
-      "id": "a9836e9d1ba8",
-      "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
-      "link": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
-      "date": "2026-12-01T12:15:00.000Z",
-      "summary": "ESA’s Hera mission team gave us our first good looks at asteroid Didymos and its moonlet Dimorphos last month, showing the handiwork of NASA’s DART mission, which impacted Dimorphos in 2022. To our…",
+      "id": "04c936f62767",
+      "title": "This Autonomous Hovering Robot Could Explore Lunar Lava Tubes",
+      "link": "https://www.universetoday.com/articles/this-autonomous-hovering-robot-could-explore-lunar-lava-tubes",
+      "date": "2026-12-10T15:33:37.000Z",
+      "summary": "Lunar lava tubes are two things: pristine environments that are desirable scientific targets, and potential safe spaces for lunar astronauts. But they need to be explored first, and we need very…",
       "themes": [
-        "solar-system",
-        "missions"
+        "solar-system"
       ]
     }
   ]
